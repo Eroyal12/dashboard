@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="sticky bottom-0 left-0 right-0 p-4 bg-gray-900/50 backdrop-blur-lg border-t border-gray-700/50 text-center animate-slide-up">
+    <footer className="sticky bottom-0 left-0 right-0 p-4 bg-gray-900 border-t border-gray-700/50 text-center animate-slide-up">
       <div className="container mx-auto flex items-center justify-center gap-2 text-gray-400 text-sm">
         <svg
           className="w-5 h-5 text-green-400"
